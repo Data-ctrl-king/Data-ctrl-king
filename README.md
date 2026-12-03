@@ -1,23 +1,29 @@
 # 👋 Hi, I'm **George Ohemeng**
 
 📍 Based in the Czech Republic — Open to Remote & EU Opportunities  
-📊 Business Intelligence Analyst | Power BI • Excel • SQL  
+📊  BUSINESS ANALYST | DATA ANALYTICS | BUSINESS INTELLIGENCE
 📫 Email: georgeohe6@gmail.com  
 
-Insight-driven BI Analyst focused on delivering clear, actionable insights for **Supply Chain**, **Logistics**, and **Retail Operations**.  
-Passionate about solving problems, improving performance, and turning data into smarter decisions.
+Business Analyst focused on delivering clear, actionable insights across Supply Chain, Logistics, and Retail Operations. Experienced in analysing business performance, improving operational processes, and transforming data into meaningful insights that support smarter business decisions.
+
+Passionate about solving business problems, improving performance, and supporting data-driven decision-making.
+
 
 ---
 
-## 🚀 Core Skills 
-Power BI (DAX, M),Data Modelling, KPI Dashboards
-Reporting Automation , SQL, ETL workflows
-Business KPIs, Data Quality Monitoring,Power Platform
-Excel (Advanced), Python (Basic) ,SQL (Foundation), dbt (Learning)
-Stakeholder Collaboration, Problem-Solving, Communication,
-Agile Methods 
+## 🚀 CORE SKILLS
 
-  ## Tool's 
+Business Analysis: Requirements Gathering and Elicitation, Business Requirements Documents (BRDs), Stakeholder Workshops, Process Mapping, User Acceptance Testing (UAT), Business–IT Liaison
+
+Data Analytics: SQL, Data Validation, Data Quality Controls, Data Modelling, ETL Concepts, Data Warehousing
+
+Business Intelligence & Reporting: Power BI, DAX, Power Query, Semantic Models, KPI Dashboards, Reporting Automation
+
+Supply Chain & Operations: Supply Chain KPIs, Logistics Reporting, Inventory Management, Cost Management, Operational Performance Reporting
+
+Delivery & Collaboration: Agile / Iterative Delivery, KPI Standardisation, Stakeholder Feedback, Cross-functional Collaboration, Analytical Problem-Solving
+
+   ## Tool's 
   🧩 - Power BI — DAX, Data Modeling, KPI Dashboards, Automation  
  - Excel — PivotTables, Power Query, Dashboard Design  
 - SQL — Queries, Joins, Stored Procedures, Performance Optimization
